@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+</head>
+<body>
+
+
+
+    <script>
+        //  1. Function declaration
+        // function fullName(firstName, lastName){
+            // let firstName="Masud"
+            // let lastName="Hasan"
+            // console.log(firstName + " " + lastName);
+            // document.write(`<h1>${firstName} ${lastName} </h1>`)
+            
+        // }
+        // fullName("Sheikh", "Raihan");
+        // fullName("Yousup", "Afrid");
+
+        // function sum(a=0,b=0){
+        //     document.write(`<h1>Sum is ${a+b} </h1>`)
+        // }
+        //  function sub(a=0,b=0){
+        //     document.write(`<h1>Sub is ${a-b} </h1>`)
+        // }
+
+        //  sum(50,10);
+        //  sub(55,35);
+
+        // function greetings(firstName = "", lastName = ""){
+        //     return `<h1>Assalamualaikum, ${firstName} ${lastName} </h1>`
+        // }
+        // document.write(greetings("Faisal", "Afrid"));
+
+        // function calculator(a, op  ,b){
+        //     if(op == "+"){
+        //         return a + b;
+        //     }else if(op == "-"){
+        //         return a - b;
+        //     }else if(op == "*"){
+        //         return a * b;
+        //     }else if(op == "/"){
+        //         return a / b;
+        //     }
+        // }
+        // document.writeln(calculator(45,"+",100));
+        // document.writeln(calculator(45,"-",5));
+        // document.writeln(calculator(45,"*",5));
+        // document.writeln(calculator(45,"/",5));
+
+        // function totalcoast(price, quantity){
+        //     return price * quantity;
+        // }
+        // // document.write(totalcoast(100,5));
+        // console.log(`${totalcoast(50,7)}tk`);
+        
+        // arrow function
+        // const abc = function (name){
+        //       return name;
+        // }
+        // const fullname = (firstName, lastName)=>{
+        //      return firstName + " " + lastName;
+        // }
+        // console.log(fullname("Hamid", "Hasan"));
+        
+        // const fullname = (firstName, lastName) => firstName + " " + lastName;
+        // console.log(fullname("Raihan", "Hasan"));
+
+        // const fullname = ()  => "Helo World"
+        // console.log(fullname());
+
+        // call back function 
+
+    // function hello(name, callback){
+    //         return `Hello ${name} ${callback}`
+    // }
+    // function goTo(){
+    //     return "Go to your home"
+    // }
+    // console.log(hello("hasan", goTo()));
+
+    // function hello2(name, callback){
+    //     return `Hello ${name} ${callback}`
+    // }
+    // let output = hello2("Masud", ()=>{ return "Valu hoya jao"})
+    // console.log(output);
+
+    // reqursive function 
+
+    // function start(){
+    //     setTimeout(() => {
+    //         let date= new Date();
+    //         console.log(date.toLocaleTimeString())
+    //         start()
+    //     }, 1000);       
+    // }
+    // start()
+    // let time=1000;
+    //   function cdf(name){
+    //     document.write(`${name}`);
+    //     time--;  
+    //     if(time == 0){
+    //         return;
+    //     }
+    //     cdf("Masud Hasan");
+    //   }
+    //    cdf("Masud Hasan");
+
+
+    // turnary oparator 
+
+    let age = 21;
+    let message;
+       if(age >= 21){
+        message= "Get the licnse"
+       }else{
+        message= "Did not Get the licnse"
+       }
+      let message2 = age >= 21 ? "Get the licnse" : "Did not Get the licnse";
+      console.log(message);
+      console.log(message2);
+    let isStudent = true;
+    let message3 =  isStudent ? "you are a student" : "did not you are a student";
+       console.log(message3);
+
+    let cost = parseInt(pormpt("Enter cost: "));
+    let discount = cost >= 150 ? 10/100 : 0;
+    let total = cost - cost*discount;
+    
+    discount ? console.log(`Expense is ${cost}TK, Applied discount ${discount * 100}. Total expense is: ${Math.floor(total)}TK`) : console.log(`Total Expense is: ${total}TK`);  
+    </script> 
+    
+</body>
+</html>
