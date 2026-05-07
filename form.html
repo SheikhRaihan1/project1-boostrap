@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form action="" id="f" name="f" style="width: 400px; margin: 0 auto;">
+        <div>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div>
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email">
+        </div>
+        <div>
+            <label for="city">City</label>
+            <select name="city" id="city">
+                <option value="Dhaka">Dhaka</option>
+                <option value="Khulna">Khulna</option>
+                <option value="Feni">Feni</option>
+                <option value="Noakhali">Noakhali</option>
+            </select>
+        </div>
+        <div class="checkbox">
+            <label for="">Gender</label>
+            <label for="Male">
+                Male
+                <input type="radio" name="gender" value="Male" chacked>
+            </label>
+           
+            <label for="Female">
+                Female
+                <input type="radio" name="gender" value="Female" chacked>
+            </label>
+        </div>
+        <div class="checkbox">
+            <label for="Bangla">
+                Bangla
+                <input type="checkbox" name="subject" id="Bangla" value=Bangla">
+            </label>
+            <label for="English">
+                English
+                <input type="checkbox" name="subject" id="English" value=English">
+            </label>
+            <label for="Math">
+                Math
+                <input type="checkbox" name="subject" id="Math" value=Math">
+            </label>
+            <label for="ICT">
+                ICT
+                <input type="checkbox" name="subject" id="ICT" value=ICT">
+            </label>
+
+        </div>
+        <div>
+            <label for="comment">Comment</label>
+            <textarea name="comment" id="comment"></textarea>
+        </div>
+        <div>
+            <input type="submit" name="" id="">
+        </div>
+    </form>
+
+    <script>
+        let form = document.getElementById("f");
+        form.onsubmit= function(e){
+            e.preventDefault();
+            let name= form.name.value;
+            let email= form.email.value;
+            let city= form.city.value;
+            let genders= form.gender;
+            let selectGender="";
+            let subjects= form.subject;
+            let selectSubject="";
+            let comment= form.comment.value;
+
+            for( gender of genders){
+                if(gender.checked){
+                    selectGender=gender.value;
+                }
+            }
+            for(subject of subjects){
+                if(subject.checked){
+                    selectSubject += subject.value +",";
+                }
+            }
+        console.log(selectSubject);
+
+        let w= window.open("", "-blank", "width=200,height=200");
+            w.document.write(` <h4>Name:${name}</h4`);
+            w.document.write(` <p>Email:${email}</p`);
+            w.document.write(` <p>City:${city}</p`);
+            w.document.write(` <p>Gender:${selectGender}</p`);
+            w.document.write(` <p>Subect:${selectSubject}</p`);
+            w.document.write(` <p>Comment:${comment}</p`);
+            w.document.write(`<button onclick="self.close()">close</button>`);
+            w.document.write(`<button onclick="print()">print</button>`);
+
+        };
+
+
+        
+
+
+        
+    </script>
+    
+</body>
+</html>

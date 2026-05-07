@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objeect LIteral</title>
+</head>
+
+<body>
+
+
+    <script>
+        // Creatung an object Literal
+        let person1 = {
+            firstName: "John",
+            lastName: "Doe",
+            age: 26,
+            isStudent: true,
+        };
+        let person2 = {
+            firstName: "Rashed",
+            lastName: "Khan",
+            age: 22,
+            isStudent: true,
+            fullName: function () {
+                console.log(this.firstName + " " + this.lastName);
+
+            }
+        }
+        // function person3(firstName, lastName, age, isStudent){
+        //     this.firstName = firstName;
+        //     this.lastName = firstName;
+        //     this.age = age;
+        //     this.isStudent = isStudent;
+        //     this.fullName = function (){
+        //         console.log(this.firstName + " " + this.lastName);
+        //     }
+        // }
+        // let sheikh = new person3("Sheikh", "Raihan", "24", "true");
+        // let afrid = new person3("Faisal", "Afrid", "22", "true");
+        // console.log(sheikh.fullName());
+
+        // Constructor
+
+        class PersonBluprint {
+            constructor(firstName, lastName, age, isStudent) {
+                this.firstName = firstName;
+                this.lastName = lastName;
+                this.age = age;
+                this.isStudent = isStudent;
+
+            }
+            fullName(){
+                console.log(this.firstName + " " + this.lastName);  
+            }
+        }
+
+        let faisal = new PersonBluprint("Faisal", "Afrid", "22", "true");
+        let sheikh = new PersonBluprint("Sheikh", "Raihan", "24", "true");
+
+        faisal.fullName();
+        sheikh.fullName();
+        console.log(faisal);
+        console.log(sheikh);
+        
+
+
+    </script>
+
+</body>
+
+</html>

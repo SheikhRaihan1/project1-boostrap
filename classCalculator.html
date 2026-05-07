@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Calculator {
+            numbr= 100;
+            constructor(avalue, bvalue){
+                this.a = avalue;
+                this.b = bvalue;
+            }
+            add() {
+                return   this.a +  this.b;
+            }
+            sub(b) {
+                return this.number - b;
+            }
+            static mul(a, b) {
+                return a * b;
+            }
+            static div(a, b) {
+                return a / b;
+            }
+        }
+         let cal= new Calculator(40,20);
+
+         console.log(cal.add());
+         console.log(cal.sub(20));
+
+         console.log(Calculator.mul(10,20));
+         console.log(Calculator.div (10,5));
+
+
+         class Car{
+            constructor(name, price, brand, image){
+                this.carName = name;
+                this.carPrice = price;
+                this.carBrand = brand;
+                this.carImage = image;
+            }
+            // abstraction
+            engineStart(){
+                this.spark();
+                this.injectfuel();
+                this.piston();
+
+                console.log("Engin started");
+                
+            }
+            spark(){
+                console.log(spark);
+                
+            }
+            injectfuel(){
+                console.log("fuel injection");  
+            }
+            piston(){
+                console.log("turn on piston");
+                
+            }
+         }
+         let toyota = new Car("toyota Corola", "50000", "Toyota", "https://www.toyota.com/corolla/");
+
+         console.log(toyota);
+
+         class Animal{
+            constructor(name_value,age_value, habitant_value){
+                  this.name= name_value;
+                  this.average_age= age_value;
+                  this.habitant= habitant_value;
+            }
+
+            speak(language){
+                return `${this.name} speaks in ${language}`;
+            }
+         }
+
+         let man= new Animal("Man", 72, "land");
+        let dog= new Animal("Bob", 12, "land");
+
+         console.log(man.speak("Bangla, English, Portugis"));
+         console.log(dog.speak("Barks"));
+
+        //  inheritance
+
+        class Human extends Animal{
+             constructor(name_value,age_value, habitant_value, location_value, gender_value){
+                super(name_value,age_value, habitant_value)
+                  this.logation= location_value;
+                  this.gender= gender_value;
+            }
+
+        }
+        let khalid= new Human("Khalid", 24, "land", "Dhaka", "Male");
+        console.log( khalid.name, khalid.average_age, khalid.gender, khalid.speak("Bangla"));
+        
+        //  polymorphism
+         class pet extends Animal{
+              constructor(name_value,age_value, habitant_value, isVaccenied, owner_name ){
+
+                super(name_value,age_value, habitant_value)
+
+                  this.isVaccenied= isVaccenied;
+                  this.owner_name= owner_name;
+            }
+        //   polymorphism overriding  parents method
+        // abstruction
+            speak(){
+                return this.vocalcord();
+            }
+
+            vocalcord(){
+                return ` ${this.name} barks in evening`
+            }
+            walk(){
+                return ` ${this.name} walks in park 7`
+            }
+            //    Encapsulation
+             setName(name){
+               this.name= name;
+          }
+
+          getName(){
+            return this.name;
+          }
+         }
+
+         let dogs= new pet("Mark", 6, "land", true, "Rashed");
+         console.log(dogs.walk(), dogs.speak());
+         dogs.setName("Bulldog");
+         console.log(dogs.getName()
+);
+         
+         
+
+    </script>
+</body>
+</html>
